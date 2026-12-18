@@ -7,7 +7,8 @@ Praxisnahe Übungsreihen zu Netzwerkdiensten, jeweils mit Windows-Server und Lin
 | Ordner | Thema | Stand |
 |---|---|---|
 | [`dns-grundlagen/`](dns-grundlagen/) | DNS-Grundlagen mit Windows-DNS und BIND 9 (12 Module, 112 Übungseinheiten) | fertig |
-| `dnssec/` | DNSSEC | geplant |
+| [`dnssec/`](dnssec/) | DNS Security und DNSSEC mit BIND 9.18 (12 Module, 108 UE) | fertig |
+| [`ldap/`](ldap/) | LDAP und Verzeichnisdienste mit OpenLDAP 2.6 (12 Module, 108 UE) | fertig |
 | `dhcp/` | DHCP | fertig |
 
 ## Aufbau jeder Reihe
